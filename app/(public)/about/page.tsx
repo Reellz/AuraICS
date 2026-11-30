@@ -203,15 +203,11 @@ export default function AboutPage() {
           <h2 className="font-brand-header mt-3 text-3xl text-brand-green-900 sm:text-4xl">
             The people who teach and care
           </h2>
-          <p className="body-text mt-4 max-w-xl text-brand-green-900/75">
-            Add each member to this list when their name, role, and photograph
-            are confirmed.
-          </p>
 
           <ul className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
             {STAFF.map((person) => (
               <li key={person.name}>
-                <div className="relative aspect-[4/5] overflow-hidden bg-brand-green-100">
+                <div className="relative aspect-2/3 overflow-hidden bg-brand-green-100">
                   <Image
                     src={person.image}
                     alt={person.name}
