@@ -15,8 +15,8 @@ const CATEGORIES = [
 
 const FAQS = [
   {
-    q: "How can I enrol my child?",
-    a: "Start on the Admissions page or email info@auraics.com. The school reviews your enquiry and tells you the next step. An enquiry is not a confirmed place.",
+    q: "How can I enroll my child?",
+    a: "Start on the Admissions page or email infoaics25@gmail.com. The school reviews your enquiry and tells you the next step. An enquiry is not a confirmed place.",
   },
   {
     q: "What programmes does AICS offer?",
@@ -24,7 +24,7 @@ const FAQS = [
   },
   {
     q: "How can I contact the admissions team?",
-    a: "Email info@auraics.com or call +256 751 420 955.",
+    a: "Email infoaics25@gmail.com or call +256 751 420 955.",
   },
   {
     q: "Where is AICS located?",
