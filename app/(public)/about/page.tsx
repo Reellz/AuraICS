@@ -65,6 +65,24 @@ const ABOUT_DATA = {
   ],
 };
 
+const STAFF = [
+  {
+    name: "Mrs. Sarah Bwambale",
+    role: "Principal & Director",
+    image: "/global/about/principal.jpg",
+  },
+  {
+    name: "Rev. Alex Bwambale",
+    role: "Director",
+    image: "/global/about/staff2.jpg",
+  },
+  {
+    name: "Ms. Deborah Apio",
+    role: "Head of Kindergarten/ECD",
+    image: "/global/about/staff1.jpg",
+  },
+];
+
 export default function AboutPage() {
   const [strategyOpen, setStrategyOpen] = useState(false);
 
@@ -175,6 +193,40 @@ export default function AboutPage() {
               </Link>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Staff */}
+      <section className="bg-[#ADEBB3]/20 px-6 py-16 sm:px-10 lg:px-16 lg:py-24">
+        <div className="mx-auto max-w-6xl">
+          <p className="ui-label text-sm text-brand-orange">Our staff</p>
+          <h2 className="font-brand-header mt-3 text-3xl text-brand-green-900 sm:text-4xl">
+            The people who teach and care
+          </h2>
+          <p className="body-text mt-4 max-w-xl text-brand-green-900/75">
+            Add each member to this list when their name, role, and photograph
+            are confirmed.
+          </p>
+
+          <ul className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+            {STAFF.map((person) => (
+              <li key={person.name}>
+                <div className="relative aspect-[4/5] overflow-hidden bg-brand-green-100">
+                  <Image
+                    src={person.image}
+                    alt={person.name}
+                    fill
+                    className="object-cover rounded rounded-2xl"
+                    sizes="(max-width: 640px) 100vw, 33vw"
+                  />
+                </div>
+                <h3 className="font-lato mt-4 text-lg font-semibold text-brand-green-900">
+                  {person.name}
+                </h3>
+                <p className="text-sm text-brand-orange">{person.role}</p>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
