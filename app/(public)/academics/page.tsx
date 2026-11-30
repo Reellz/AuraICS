@@ -10,7 +10,7 @@ const PROGRAMMES = [
   },
   {
     title: "ACE Curriculum",
-    text: "An individualised, mastery-based programme that integrates Christian values with academic learning. Students progress at their own pace through carefully sequenced materials from early years through secondary.",
+    text: "A personalized, mastery-based programme that integrates Christian values with academic learning. Students progress at their own pace through carefully sequenced materials from early years through secondary.",
     stages: ["Foundation", "Intermediate", "Senior", "FET"],
   },
   {
@@ -116,7 +116,7 @@ export default function AcademicsPage() {
                 in knowledge, wisdom, and character.
               </p>
               <p>
-                Our approach is individualised. Students progress at a pace that
+                Our approach is personalized. Students progress at a pace that
                 matches their understanding, with mentorship that helps them
                 master concepts before moving forward. Critical thinking and
                 problem-solving are developed alongside spiritual maturity.

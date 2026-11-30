@@ -45,7 +45,7 @@ export default function Page() {
           {/* Heading */}
           <div className="mb-10 text-center sm:mb-14">
             <h2 className="font-brand-header text-3xl text-brand-green-900 sm:text-4xl lg:text-5xl">
-              An Individualized Learning Experience
+              An Personalized Learning Experience
               <br className="hidden sm:block" /> For Each Child
             </h2>
           </div>

@@ -29,7 +29,7 @@ const PHOTOS: Photo[] = [
     id: "gathering",
     src: "/global/gallery/gal3.jpg",
     alt: "AICS students together",
-    title: "Students' portrait",
+    title: "Focused Students",
   },
   {
     id: "campus",
