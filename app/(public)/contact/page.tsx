@@ -275,8 +275,8 @@ export default function ContactPage() {
 
       <section className="border-t border-brand-green-900/10 px-6 py-16 sm:px-10 lg:px-16">
         <div className="mx-auto max-w-3xl">
-          <h2 className="font-brand-header text-3xl text-brand-green-900">
-            Questions
+          <h2 className="font-brand-header text-3xl text-brand-green-900 uppercase">
+            Faqs
           </h2>
           <div className="mt-6 border-t border-brand-green-900/10">
             {FAQS.map((item) => (

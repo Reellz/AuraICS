@@ -4,5 +4,6 @@ export const ROUTES = {
     academics: '/academics',
     contact: '/contact',
     gallery: '/gallery',
-    events: '/events'
+    events: '/events',
+    giving: '/giving'
 } as const;

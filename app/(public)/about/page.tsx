@@ -72,7 +72,7 @@ const STAFF = [
     image: "/global/about/principal.jpg",
   },
   {
-    name: "Rev. Alex Bwambale",
+    name: "Rev. Alex Abraham Bwambale",
     role: "Director",
     image: "/global/about/staff2.jpg",
   },
