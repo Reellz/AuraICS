@@ -39,10 +39,8 @@ export default function Page() {
       <HomeHero />
       <Column />
 
-      {/* Personalized Learning section */}
       <section className="bg-brand-green-100 px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
-          {/* Heading */}
           <div className="mb-10 text-center sm:mb-14">
             <h2 className="font-brand-header text-3xl text-brand-green-900 sm:text-4xl lg:text-5xl">
               An Personalized Learning Experience
@@ -50,7 +48,6 @@ export default function Page() {
             </h2>
           </div>
 
-          {/* Cards */}
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
             {cardData.map((item) => (
               <Card
@@ -68,18 +65,16 @@ export default function Page() {
       <section className="bg-brand-cream px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-6xl overflow-hidden rounded-2xl bg-white shadow-lg sm:rounded-3xl">
           <div className="grid grid-cols-1 lg:grid-cols-2">
-            {/* Image */}
             <div className="relative aspect-[4/3] lg:aspect-auto lg:min-h-[420px]">
               <Image
                 src="/global/home/admis1.jpg"
-                alt="Student potrait."
+                alt="Student portrait"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
             </div>
 
-            {/* Text panel */}
             <div className="flex flex-col justify-center bg-brand-primary px-6 py-10 sm:px-10 sm:py-14 lg:px-12 lg:py-16">
               <h2 className="font-brand-header text-3xl leading-tight text-white sm:text-4xl lg:text-5xl">
                 Start your child&apos;s academic journey at AuraICS
@@ -105,33 +100,57 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section className="bg-brand-green-100 px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-      <div className="mx-auto max-w-4xl text-center">
-        <p className="ui-label text-sm text-brand-primary">Our Approach</p>
 
-        <h2 className="font-brand-header mt-3 text-3xl text-brand-green-900 sm:text-4xl lg:text-5xl">
-          Education shaped around the whole child
-        </h2>
-
-        <div className="mx-auto mt-4 h-0.5 w-16 bg-brand-gold" />
-
-        <p className="body-text mx-auto mt-6 max-w-2xl text-base leading-relaxed text-brand-green-900/80 sm:text-lg">
-          Every programme at AuraICS is designed to support academic growth,
-          spiritual formation, and character development together. We work
-          alongside families to create an environment where students are known,
-          challenged, and equipped for what comes next.
-        </p>
-
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-          <Link
-            href="/academics"
-            className="inline-flex items-center rounded-lg bg-brand-primary px-8 py-3.5 font-lato text-base font-bold text-brand-cream transition hover:bg-brand-green-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary/40"
-          >
-            Explore Academics
-          </Link>
+      <section className="bg-brand-primary px-6 py-16 text-white sm:px-10 lg:px-16 lg:py-24">
+        <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-7">
+            <p className="ui-label text-sm text-brand-orange">Blessed2Bless</p>
+            <h2 className="font-brand-header mt-3 text-3xl sm:text-4xl lg:text-5xl">
+              Help a child stay in school.
+            </h2>
+            <p className="body-text mt-5 max-w-xl text-base leading-relaxed text-white/80 sm:text-lg">
+              The B2B fund sponsors the education of children whose families
+              cannot meet the cost of school on their own.
+            </p>
+          </div>
+          <div className="lg:col-span-5 lg:text-right">
+            <Link
+              href="/giving"
+              className="inline-flex items-center rounded-lg bg-brand-orange px-6 py-3.5 font-lato text-base font-bold text-white transition hover:bg-brand-gold hover:text-brand-green-900"
+            >
+              Give through B2B
+            </Link>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <section className="bg-brand-green-100 px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+        <div className="mx-auto max-w-4xl text-center">
+          <p className="ui-label text-sm text-brand-primary">Our Approach</p>
+
+          <h2 className="font-brand-header mt-3 text-3xl text-brand-green-900 sm:text-4xl lg:text-5xl">
+            Education shaped around the whole child
+          </h2>
+
+          <div className="mx-auto mt-4 h-0.5 w-16 bg-brand-gold" />
+
+          <p className="body-text mx-auto mt-6 max-w-2xl text-base leading-relaxed text-brand-green-900/80 sm:text-lg">
+            Every programme at AuraICS is designed to support academic growth,
+            spiritual formation, and character development together. We work
+            alongside families to create an environment where students are known,
+            challenged, and equipped for what comes next.
+          </p>
+
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
+            <Link
+              href="/academics"
+              className="inline-flex items-center rounded-lg bg-brand-primary px-8 py-3.5 font-lato text-base font-bold text-brand-cream transition hover:bg-brand-green-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary/40"
+            >
+              Explore Academics
+            </Link>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
